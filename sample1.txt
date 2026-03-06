@@ -1,0 +1,27 @@
+2k cloth (23g each)
+2k silv thread (0.07g each) Note: Had 2711 before starting 
+1k crafts
+---- 
+
+end result with 28.6% resourcefull:
+
++243 cloth
++258 thread
+----
++501
+
+total disenchants:
+985
+
+end result:
+Radiant shards
+    - r1 356
+    - r2 923
+Refulgent copper ore x60
+void tempered leather x61
+void tempered scales x64
+bright linen x75
+tanquility bloom x52
+
+
+
